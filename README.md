@@ -1,5 +1,5 @@
 # tcc-adesg
-TCC ADESG 69o CEPE - Grupo 3 Charlie - Segurança Alimentar e Agricultura Sustentável no Estado de São Paulo
+TCC ADESG 69o CEPE - Grupo 3 Charlie - Segurança Alimentar e Agronegócio Sustentável no Estado de São Paulo
 
 ## Código-fonte e parâmetros do balanço alimentar
 
